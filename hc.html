@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prayer Counter P2</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p style="font-size: 40px; text-align:center;">Prayer Counter P2</p>
+    <p style="font-size: 40px; text-align:center;">Hanuman Chalisa</p>
+    <!--Hanuman Chalisa-->
+    <P class="hc" id="op2"></P>
+    <center><button id="a2" class="hc" onclick="add()" value="Click">Click</button></center><br><br>
+    <center><button id="rs2" class="hc" onclick="reset()">Reset</button></center><br><br>
+    <center><a href="index.html"><button id="h2" class="hc">Home</button></a></center> 
+    
+    <audio id="myAudio" src="bell-cut.mp3"></audio>
+
+
+    <script type="text/javascript">
+        var x = 0;
+        document.getElementById('op2').innerHTML=x;
+
+        let audio= new audio
+        function add(){
+            x=x+1;
+            document.getElementById('op2').innerHTML=x;
+            if(x==7){
+                playAudio();
+            }
+        }
+
+        function reset(){
+            x=0;
+            document.getElementById('op2').innerHTML=x;
+        }
+
+        function playAudio(){
+            let audio = document.getElementById('myAudio');
+            audio.play();
+        }
+
+    </script>
+</body>
+
+</html>

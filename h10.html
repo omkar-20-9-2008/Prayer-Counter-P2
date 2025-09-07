@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prayer Counter P2</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p style="font-size: 40px; text-align:center;">Prayer Counter P2</p>
+    <!--x10-->
+
+    <P class="x10" id="op1"></P>
+    <center><button id="a1" class="x10" onclick="add()" value="Click">Click</button></center><br><br>
+    <center><button id="rs1" class="x10" onclick="reset()">Reset</button></center><br><br>
+    <center><a href="index.html"><button id="h1" class="x10">Home</button></a></center> 
+    
+    <audio id="myAudio" src="bell-cut.mp3"></audio>
+
+
+    <script type="text/javascript">
+        var x = 0;
+        document.getElementById('op1').innerHTML=x;
+
+        let audio= new audio
+        function add(){
+            x=x+10;
+            document.getElementById('op1').innerHTML=x;
+            if(x==100){
+                playAudio();
+            }
+        }
+
+        function reset(){
+            x=0;
+            document.getElementById('op1').innerHTML=x;
+        }
+
+        function playAudio(){
+            let audio = document.getElementById('myAudio');
+            audio.play();
+        }
+
+    </script>
+</body>
+
+</html>
